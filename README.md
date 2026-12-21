@@ -89,5 +89,8 @@
 
 ## 贡献者
 
-- **Tony（@MeditatorLCH）** — 项目发起、需求与使用反馈、提供测试环境并配合正版账号实机验证。
-- **DeepSeek Harness（AI 编程助手）** — 插件实现、协议适配、测试、文档和发布整理。
+<img src="icon.svg" alt="DeepSeek 头像" width="72" align="left" hspace="14">
+
+**DeepSeek** — 插件实现、协议适配、测试、文档和发布整理。
+
+<br clear="left">
