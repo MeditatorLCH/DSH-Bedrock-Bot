@@ -1,0 +1,9 @@
+# Runtime Microsoft/Xbox token cache: never commit or share.
+/data/
+/dist/
+
+# Installed dependencies and package-manager caches are local only.
+node_modules/
+.pnpm-store/
+.pnpm-cache/
+**/*.log

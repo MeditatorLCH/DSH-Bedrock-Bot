@@ -1,0 +1,42 @@
+{
+  "name": "@local/dsh-minecraft-bedrock",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Minecraft Bedrock Edition companion for DeepSeek Harness: Microsoft device-code sign-in, joining servers, movement, jumping, using items/blocks/entities, attacking, events, and chat.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "vendor/bedboo/packages",
+    "vendor/bedboo/COPYING",
+    "vendor/bedboo/COPYING.LESSER",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "INSTALL.md",
+    "UPGRADING.md",
+    "CHANGELOG.md",
+    "THIRD_PARTY_NOTICES.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MeditatorLCH/DSH-Bedrock-Bot.git"
+  },
+  "engines": {
+    "node": ">=24",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: minecraft-bedrock-bot
+      name: '@local/dsh-minecraft-bedrock'
+      config: {}
