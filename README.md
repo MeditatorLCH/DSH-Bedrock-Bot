@@ -4,6 +4,14 @@
 
 > **下载说明：** GitHub 上保存的是轻量源码，不含约 730 MB 的第三方运行依赖，也不含登录缓存、测试文件或便携 ZIP。本机已装配并通过真实工具测试；从源码在另一台电脑重建依赖的步骤与尚未自动化之处见 [`INSTALL.md`](INSTALL.md) 和 [`UPGRADING.md`](UPGRADING.md)。
 
+### 让另一台 DSH 安装
+
+把这个仓库链接和下面这句话一起发给对方 DSH：
+
+> 请帮我安装这个 DSH 插件：`https://github.com/MeditatorLCH/DSH-Bedrock-Bot`。先阅读仓库里的 `README.md`、`INSTALL.md`、`UPGRADING.md` 和 `THIRD_PARTY_NOTICES.md`，按说明准备运行依赖、安装并启用插件，最后验证 8 个 `mcbe_*` 工具。不要接受或索取 Microsoft 密码、验证码或令牌。
+
+注意：仓库是轻量源码，不包含 `node_modules` 和登录缓存。对方 DSH 需要联网重新装配第三方依赖；当前还没有自动安装脚本或可直接运行的便携包，不能声称已经一键安装验证。
+
 ## 在 DSH 里使用
 
 安装后，插件会注册 8 个以 `mcbe_` 开头的工具，和已有的 Java 版 `whale_craft` 的 `mc_*` 工具不冲突。
