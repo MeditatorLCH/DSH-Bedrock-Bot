@@ -99,9 +99,9 @@ export function apply (ctx) {
     },
     {
       name: 'mcbe_move',
-      description: '控制机器人在基岩版服务器中移动。action=walk 朝当前朝向的相对方向走 0.05–10 秒（默认 1 秒，可 jump=true 同时起跳）；action=jump 原地起跳，可带 direction 向前/后/左/右跳跃；action=look_at 把视角转向指定坐标；action=stop 立即松开所有移动键。walk/jump 会等待完成并返回坐标变化。这里是有界输入，不会寻路或瞬移。',
+      description: '控制机器人在基岩版服务器中移动。action=walk 朝当前朝向的相对方向走 0.05–10 秒（默认 1 秒，可 jump=true 同时起跳）；action=jump 原地起跳，可带 direction 向前/后/左/右跳跃；action=look_at 把视角转向指定坐标；action=stop 立即松开所有移动键；action=dismount 从当前骑乘的矿车、船或生物上下来。walk/jump 会等待完成并返回坐标变化。这里是有界输入，不会寻路或瞬移。',
       parameters: objectSchema({
-        action: { type: 'string', enum: ['walk', 'jump', 'look_at', 'stop'], description: '移动动作。' },
+        action: { type: 'string', enum: ['walk', 'jump', 'look_at', 'stop', 'dismount'], description: '移动动作。' },
         direction: { type: 'string', enum: ['forward', 'back', 'left', 'right'], description: 'walk 必填；jump 可选；相对当前朝向。' },
         seconds: { type: 'number', minimum: 0.05, maximum: 10, description: 'walk 持续时间（秒），默认 1，上限 10。' },
         jump: { type: 'boolean', description: 'walk 时是否同时起跳，默认 false。' },

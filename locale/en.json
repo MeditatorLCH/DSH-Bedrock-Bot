@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Minecraft Bedrock companion",
-    "description": "Lets DSH join a Minecraft Bedrock Edition server with a Microsoft account, inspect status, chat and read events, walk, jump, turn, use items or blocks, interact with entities, and attack. The account must own Bedrock; sign-in uses Microsoft's official device-code flow. Offline mode is only for explicitly designated test servers. An isolated worker starts on demand and exits after disconnecting to release memory. Supports official BDS protocol families 1.26.40, 1.26.45, 1.26.51, 1.26.60, and 1.26.70/1.26.71."
+    "description": "Lets DSH join a Minecraft Bedrock Edition server with a Microsoft account, inspect status, chat and read events, walk, jump, turn, dismount from minecarts or other vehicles, use items or blocks, interact with entities, and attack. The account must own Bedrock; sign-in uses Microsoft's official device-code flow. Offline mode is only for explicitly designated test servers. An isolated worker starts on demand and exits after disconnecting to release memory. Supports official BDS protocol families 1.26.40, 1.26.45, 1.26.51, 1.26.60, and 1.26.70/1.26.71."
   }
 }
