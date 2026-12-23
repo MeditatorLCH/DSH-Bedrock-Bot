@@ -3,6 +3,10 @@
 ## 未发布
 
 - `mcbe_move` 新增 `dismount`：从当前骑乘的矿车、船或生物上下来；`mcbe_status` 新增 `bot.vehicle` 显示当前载具。
+- `mcbe_status` 新增 `nearbyBlocks`：汇总机器人水平 2 格、脚下一格到头顶两格范围内已加载的非空气方块。
+- `mcbe_status` 新增 `inventory`：列出背包和快捷栏中所有非空物品的槽位、名称和数量。
+- `mcbe_act` 新增 `move_to_hotbar`：指定 `inventorySlot` 和 `hotbarSlot`，把背包物品移到快捷栏。
+- `mcbe_act` 新增 `dig`：用当前手持工具挖掘指定坐标的方块，并等待服务器确认方块消失。
 - 相同内容的重复 `system` 消息在 60 秒内只记一条，避免服务器刷屏冲掉玩家聊天和普通系统消息；`chat`、`whisper` 不合并。
 
 ## 0.1.0 — 2026-12-22

@@ -117,14 +117,16 @@ export function apply (ctx) {
     },
     {
       name: 'mcbe_act',
-      description: '让机器人在基岩版服务器里使用物品、交互或攻击。select_slot 选快捷栏 0–8；use_item 使用主手/副手物品（弓等可持续使用，用 release_item 松开）；release_item 结束使用；use_block 对方块使用/放置（x,y,z 为整数方块坐标）；use_entity 与附近实体交互；attack 攻击一次附近实体。attack/use_entity 可按 nearbyEntities 的 entityId、名称 name，缺省选 5 格内最近的生物/玩家。attack 会回报是否观察到目标受伤。',
+      description: '让机器人在基岩版服务器里使用物品、交互、挖掘或攻击。select_slot 选快捷栏 0–8；move_to_hotbar 把 mcbe_status.inventory 里指定 inventorySlot 的物品换到 hotbarSlot（默认当前快捷栏）；use_item 使用主手/副手物品（弓等可持续使用，用 release_item 松开）；release_item 结束使用；use_block 对方块使用/放置（x,y,z 为整数方块坐标）；dig 用当前手持工具挖掘坐标 x,y,z 的方块并等待服务器确认消失；use_entity 与附近实体交互；attack 攻击一次附近实体。attack/use_entity 可按 nearbyEntities 的 entityId、名称 name，缺省选 5 格内最近的生物/玩家。attack 会回报是否观察到目标受伤。',
       parameters: objectSchema({
-        action: { type: 'string', enum: ['select_slot', 'use_item', 'release_item', 'use_block', 'use_entity', 'attack'], description: '要执行的操作。' },
+        action: { type: 'string', enum: ['select_slot', 'move_to_hotbar', 'use_item', 'release_item', 'use_block', 'dig', 'use_entity', 'attack'], description: '要执行的操作。' },
         slot: { type: 'integer', minimum: 0, maximum: 8, description: 'select_slot 的快捷栏索引 0–8。' },
+        inventorySlot: { type: 'integer', minimum: 0, maximum: 100, description: 'move_to_hotbar 要移动的物品所在槽位，取自 mcbe_status.inventory 的 slot。' },
+        hotbarSlot: { type: 'integer', minimum: 0, maximum: 8, description: 'move_to_hotbar 的目标快捷栏索引 0–8，默认当前快捷栏。' },
         offhand: { type: 'boolean', description: 'use_item 时是否使用副手，默认 false。' },
-        x: { type: 'integer', description: 'use_block 的方块 X 坐标。' },
-        y: { type: 'integer', description: 'use_block 的方块 Y 坐标。' },
-        z: { type: 'integer', description: 'use_block 的方块 Z 坐标。' },
+        x: { type: 'integer', description: 'use_block/dig 的方块 X 坐标。' },
+        y: { type: 'integer', description: 'use_block/dig 的方块 Y 坐标。' },
+        z: { type: 'integer', description: 'use_block/dig 的方块 Z 坐标。' },
         face: { type: 'string', enum: ['up', 'down', 'north', 'south', 'east', 'west'], description: 'use_block 点击的方块面，默认 up（顶面）。' },
         entityId: { type: 'string', description: 'attack/use_entity 的目标实体 id（来自 mcbe_status 的 nearbyEntities）。' },
         name: { type: 'string', description: 'attack/use_entity 可选：按实体名称或玩家名子串选择最近的匹配目标。' }
